@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>A Little Pick-Me-Up ☕✨</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Dancing+Script:wght@700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <!-- Floating Elements Container -->
+  <div class="floating-elements" id="floatingElements"></div>
+
+  <!-- Snow Container -->
+  <div class="snow-container" id="snowContainer"></div>
+
+  <!-- Main Content -->
+  <main class="container">
+    <div class="card">
+      <div class="glow"></div>
+
+      <!-- Lottie Heart Animation -->
+      <div class="heart-container">
+        <canvas id="lottie-heart" style="width: 150px; height: 150px;"></canvas>
+      </div>
+
+      <!-- Message -->
+      <h1 class="title">
+        <span class="title-line">Hey Bub!</span>
+        <span class="sparkle">✨</span>
+      </h1>
+
+      <p class="subtitle">Working today? That's some main character energy! 🎬</p>
+
+      <div class="message-box">
+        <p class="message">
+          I heard someone's stuck at work today...
+          So I made this little thing to brighten your day!
+          You're handling it like a total pro 💪
+        </p>
+      </div>
+
+      <div class="quote-container">
+        <p class="quote" id="quote">"You're not just surviving the day, you're conquering it!"</p>
+      </div>
+
+      <!-- Interactive Button -->
+      <button class="love-btn" id="loveBtn">
+        <span class="btn-text">Click for a Surprise!</span>
+        <span class="btn-hearts">💝</span>
+      </button>
+
+      <!-- Step 1: Coffee Surprise -->
+      <div class="surprise-step" id="step1">
+        <div class="surprise-content">
+          <span class="big-heart">☕</span>
+          <p class="surprise-text">You Owe Me Coffee!</p>
+          <p class="surprise-subtext">For making your day better 😏</p>
+          <button class="next-btn" id="nextBtn1">Deal? 🤝</button>
+        </div>
+      </div>
+
+      <!-- Step 2: Ask for Name -->
+      <div class="surprise-step" id="step2">
+        <div class="surprise-content">
+          <span class="big-heart">🤔</span>
+          <p class="surprise-text">Wait a second...</p>
+          <p class="surprise-subtext">I've been calling you "R" this whole time but I'd love to know your actual name!
+            What should I call you? ✨</p>
+          <p class="hint-text">(You can tell me ?)</p>
+          <button class="next-btn" id="nextBtn2">There's more... 👀</button>
+        </div>
+      </div>
+
+      <!-- Step 3: Ask for Instagram -->
+      <div class="surprise-step" id="step3">
+        <div class="surprise-content">
+          <span class="big-heart">📱</span>
+          <p class="surprise-text">One More Thing...</p>
+          <p class="surprise-subtext">Bumble's cool and all, but I'd love to actually get to know you better!</p>
+          <div class="insta-ask">
+            <span class="insta-icon">📸</span>
+            <p class="insta-text">Maybe we could move to Instagram?<br>No pressure though 😊</p>
+          </div>
+          <button class="next-btn" id="nextBtn3">One last thing... ✨</button>
+        </div>
+      </div>
+
+      <!-- Final Message -->
+      <div class="surprise-step" id="stepFinal">
+        <div class="surprise-content final-content">
+          <span class="big-heart">✨</span>
+          <p class="surprise-text">That's All... For Now!</p>
+          <p class="surprise-subtext">Hope this made your day a little less boring.<br>Now go crush it! 💪</p>
+          <p class="signature">- Someone who wants to know you better 😏</p>
+        </div>
+      </div>
+
+      <!-- Interactive Flirty Section -->
+      <div class="flirty-section">
+        <p class="flirty-label">Why I made this for you:</p>
+        <div class="reasons-list" id="reasonsList">
+          <!-- Reasons will be added dynamically -->
+        </div>
+        <button class="reveal-btn" id="revealBtn">Tell me more... 👀</button>
+        <p class="reveal-hint" id="revealHint"></p>
+      </div>
+    </div>
+
+    <!-- Floating Hearts Animation -->
+    <div class="floating-hearts" id="floatingHearts"></div>
+  </main>
+
+  <!-- Music Toggle -->
+  <button class="music-toggle" id="musicToggle" title="Toggle Music">
+    🎵
+  </button>
+
+  <script type="module">
+    import { DotLottie } from "https://cdn.jsdelivr.net/npm/@lottiefiles/dotlottie-web/+esm";
+
+    // Initialize Lottie heart animation
+    new DotLottie({
+      autoplay: true,
+      loop: true,
+      canvas: document.getElementById("lottie-heart"),
+      src: "https://lottie.host/d755f26e-dc48-47ce-8fa6-4e88a4bd079d/7ms7keAAZ6.lottie",
+    });
+  </script>
+  <script src="script.js"></script>
+</body>
+
+</html>
